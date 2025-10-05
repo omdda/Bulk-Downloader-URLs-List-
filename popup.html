@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>Bulk Downloader (URLs List)</title>
+    <link rel="stylesheet" href="inc/css/style.css">
+</head>
+<body>
+<h3>Bulk Downloader</h3>
+
+<div class="row">
+    <label for="urls">Paste URLs (one per line)</label> <br>
+    <textarea id="urls"></textarea>
+</div>
+
+<div class="row grid">
+    <div>
+        <label>Concurrency</label><br>
+        <input id="concurrency" type="number" min="1" max="10" value="3">
+    </div>
+    <div>
+        <label>Delay (ms) between starts</label><br>
+        <input id="delay" type="number" min="50" max="10000" value="200">
+    </div>
+</div>
+
+<div class="row">
+    <label><input id="dedupe" type="checkbox" checked>Remove duplicates</label>
+</div>
+
+<div class="row">
+    <label><input id="zipAll" type="checkbox">Zip all into one file</label>
+</div>
+
+<div class="row" id="zipNameRow" style="display:none">
+    <label>Zip filename</label><br/>
+    <input id="zipName" type="text" style="width:100%" placeholder="downloads.zip"/>
+</div>
+
+<div class="row">
+    <button id="start">Start Downloads</button>
+    <button id="stop" style="margin-left:8px">Stop</button>
+</div>
+
+<div class="stats" id="stats"></div>
+
+<div class="muted">
+  Uses your current Chrome session (cookies) automatically.
+  <br>
+  <a target="_blank" href="https://aeen.sa">Aeen IT Solutions</a> development.
+</div>
+
+<script src="inc/js/jszip.min.js"></script>
+<script src="inc/js/popup.js"></script>
+</body>
+</html>

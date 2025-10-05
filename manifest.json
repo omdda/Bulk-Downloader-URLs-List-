@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Bulk Downloader (URLs List)",
+  "short_name": "Bulk DL",
+  "version": "1.0",
+  "description": "Paste a list of URLs and download them using your current browser session (cookies). Supports normal downloads or zipping into a single file.",
+  "homepage_url": "https://aeen.sa",
+  "author": "Emad Mohammed",
+  "icons": {
+    "128": "inc/icons/BulkDownloader.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Bulk Downloader"
+  },
+  "permissions": [
+    "downloads",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "inc/js/service_worker.js"
+  },
+  "options_page": "options.html"
+}
